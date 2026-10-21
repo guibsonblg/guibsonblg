@@ -2,7 +2,7 @@
 
 - Data Engineer | Python Developer
 - Formado em Sistemas para Internet pela UNIPÊ
-- Python, SQL, GCP, AWS
+- Python, SQL, Airflow, Terraform, GCP, AWS
 - Buscando melhorar a cada dia
 - Amante de jogos e música 🎮🎵
 
